@@ -14,6 +14,12 @@ You should either set these in the above file, or in the match config's ``cvars`
 
 ## File name formatting
 
+- ``get5_time_format``: time format string (default ``"%Y-%m-%d_%H``), only affects if a {TIME} tag is used in other file-name formatting cvars
+- ``get5_demo_name_format``: format to name demo files in (default ``{MATCHID}_map{MAPNUMBER}_{MAPNAME}``)
+- ``get5_event_log_format``: format to write get5 event logs to (default ``logs/get5_match{MATCHID}.log``)
+- ``get5_stats_path_format``: path where stats are output each map end if set
+
+### Substitation variables
 Note: for these, setting the cvar to an empty string ("") will disable the file writing entirely. Valid substitutions are (when surrounded by {}): 
 - TIME
 - MAPNAME
@@ -22,11 +28,6 @@ Note: for these, setting the cvar to an empty string ("") will disable the file 
 - TEAM1
 - TEAM2
 - MATCHTITLE (not yet released; will be in 0.8.x)
-
-- ``get5_time_format``: time format string (default ``"%Y-%m-%d_%H``), only affects if a {TIME} tag is used in other file-name formatting cvars
-- ``get5_demo_name_format``: format to name demo files in (default ``{MATCHID}_map{MAPNUMBER}_{MAPNAME}``)
-- ``get5_event_log_format``: format to write get5 event logs to (default ``logs/get5_match{MATCHID}.log``)
-- ``get5_stats_path_format``: path where stats are output each map end if set
 
 ## Match management timers
 - ``get5_time_to_start``: time (in seconds) teams have to ready up before forfeiting the match, 0=unlimited
