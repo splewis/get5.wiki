@@ -1,6 +1,6 @@
 Note: these are auto-executed on plugin start by the auto-generated (the 1st time the plugin starts) file ``cfg/sourcemod/get5.cfg``.
 
-You should either set these in the above file, or in the match config's ``cvars`` section. Note: cvars set in the ``cvars`` section will override other settings.
+You should either set these in the above file, or in the match config's ``cvars`` section. Note: cvars set in the ``cvars`` section of a match config will override other settings.
 
 ## Pausing
 
