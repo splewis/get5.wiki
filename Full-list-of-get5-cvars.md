@@ -14,7 +14,14 @@ You should either set these in the above file, or in the match config's ``cvars`
 
 ## File name formatting
 
-Note: for these, setting the cvar to an empty string ("") will disable the file writing entirely. Valid substitutions are (when surrounded by {}): TIME, MAPNAME, MAPNUMBER, MATCHID, TEAM1, TEAM2, MATCHTITLE.
+Note: for these, setting the cvar to an empty string ("") will disable the file writing entirely. Valid substitutions are (when surrounded by {}): 
+- TIME
+- MAPNAME
+- MAPNUMBER
+- MATCHID
+- TEAM1
+- TEAM2
+- MATCHTITLE (not yet released; will be in 0.8.x)
 
 - ``get5_time_format``: time format string (default ``"%Y-%m-%d_%H``), only affects if a {TIME} tag is used in other file-name formatting cvars
 - ``get5_demo_name_format``: format to name demo files in (default ``{MATCHID}_map{MAPNUMBER}_{MAPNAME}``)
