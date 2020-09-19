@@ -150,6 +150,7 @@ Some rules are followed in these settings:
     * map_name
     * map_number
     * client
+    * ip (since 0.7.2+)
 
 - ``player_disconnect`` (since 0.6.0+)
     * map_name
