@@ -56,6 +56,10 @@ Some rules are followed in these settings:
     * team2_series_score
     * winner 
 
+- ``series_cancel`` (since 0.7.2+)
+    * team1_series_score
+    * team2_series_score
+
 - ``map_veto``
     * team 
     * map_name
