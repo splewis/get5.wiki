@@ -13,6 +13,7 @@ You **must** edit [addons/sourcemod/configs/get5/scrim_template.cfg](https://git
 
 You can list however many players you want. Add all your coaches, analysts, ringers, and such. If someone on your list ends up being on the other team in a scrim, you can use the !ringer command to temporarily swap them (similarly, you can use !ringer to put someone not in the list, on your team temporarily).
 
+
 ## Starting the match
 
 Rather than creating a [match config](https://github.com/splewis/get5#match-schema), you should use the ``get5_scrim`` when the server is on the correct map. You can use this via rcon (``rcon get5_scrim``) or as a regular console command if you have the sourcemod changemap admin flag. You could also type ``!scrim`` in chat.
@@ -22,8 +23,8 @@ This command takes optional arguments: ``get5_scrim [other team name] [map name]
 Once you've done this, all that has to happen is teams to ready up to start the match.
 
 #### Extra commands
+- You can use `get5_ringer` in console with a steamid to add a player to the "home" team as of 0.6.0, or !ringer in chat
 - You can do !swap in chat to swap sides during the warmup phase if you want to start on a different side.
-- You can use get5_ringer in console with a steamid to add a player to the "home" team as of 0.6.0
 - If you forget commands, use ``!get5`` in chat, and you will get a user friendly menu to do all the above (new in 0.6.0+).
 
 ## Changing scrim settings
